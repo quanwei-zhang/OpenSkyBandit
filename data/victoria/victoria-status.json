@@ -1,0 +1,104 @@
+{
+  "apiVersion": "37",
+  "dishGetStatus": {
+    "deviceInfo": {
+      "id": "ut01000000-00000000-00146e7b",
+      "hardwareVersion": "rev3_proto2",
+      "softwareVersion": "2025.07.06.mr59126",
+      "countryCode": "CA",
+      "utcOffsetS": -28800,
+      "bootcount": 195,
+      "generationNumber": "1751926258",
+      "buildId": "cf9dd3a3-86fe-49a9-bc7f-f0d79fd7943b.uterm_manifest.release"
+    },
+    "deviceState": {
+      "uptimeS": "294534"
+    },
+    "obstructionStats": {
+      "validS": 252582,
+      "avgProlongedObstructionIntervalS": "NaN",
+      "timeObstructed": 3.9591072e-07,
+      "patchesValid": 4907
+    },
+    "alerts": {},
+    "downlinkThroughputBps": 52252.64,
+    "uplinkThroughputBps": 69239.57,
+    "popPingLatencyMs": 31.522835,
+    "boresightAzimuthDeg": -3.238032,
+    "boresightElevationDeg": 67.11113,
+    "gpsStats": {
+      "gpsValid": true,
+      "gpsSats": 10
+    },
+    "ethSpeedMbps": 1000,
+    "isSnrAboveNoiseFloor": true,
+    "readyStates": {
+      "cady": true,
+      "scp": true,
+      "l1l2": true,
+      "xphy": true,
+      "aap": true,
+      "rf": true
+    },
+    "softwareUpdateState": "IDLE",
+    "hasActuators": "HAS_ACTUATORS_YES",
+    "disablementCode": "OKAY",
+    "hasSignedCals": true,
+    "softwareUpdateStats": {
+      "softwareUpdateState": "IDLE",
+      "softwareUpdateProgress": 1
+    },
+    "alignmentStats": {
+      "hasActuators": "HAS_ACTUATORS_YES",
+      "actuatorState": "ACTUATOR_STATE_FAULTED",
+      "tiltAngleDeg": 23.17476,
+      "boresightAzimuthDeg": -3.238032,
+      "boresightElevationDeg": 67.11113,
+      "attitudeEstimationState": "FILTER_CONVERGED",
+      "attitudeUncertaintyDeg": 0.5864681,
+      "desiredBoresightAzimuthDeg": 0.019171901,
+      "desiredBoresightElevationDeg": 62.99573
+    },
+    "initializationDurationSeconds": {
+      "attitudeInitialization": 38,
+      "burstDetected": 53,
+      "ekfConverged": 38,
+      "firstCplane": 60,
+      "firstPopPing": 76,
+      "gpsValid": 51,
+      "initialNetworkEntry": 55,
+      "networkSchedule": 70,
+      "rfReady": 32,
+      "stableConnection": 139
+    },
+    "secondsUntilSwupdateRebootPossible": -1,
+    "plcStats": {
+      "port1Stats": {},
+      "port2Stats": {},
+      "port3Stats": {}
+    },
+    "upsuStats": {},
+    "dlBandwidthRestrictedReason": "NO_LIMIT",
+    "ulBandwidthRestrictedReason": "NO_LIMIT",
+    "apsStats": {},
+    "ned2dishQuaternion": {
+      "qScalar": -0.13229407,
+      "qX": 0.69238895,
+      "qY": -0.693706,
+      "qZ": 0.1478776
+    },
+    "config": {
+      "locationRequestMode": "LOCAL",
+      "swupdateRebootHour": 3,
+      "applySnowMeltMode": true,
+      "applyLocationRequestMode": true,
+      "applyLevelDishMode": true,
+      "applyPowerSaveStartMinutes": true,
+      "applyPowerSaveDurationMinutes": true,
+      "applyPowerSaveMode": true,
+      "applySwupdateThreeDayDeferralEnabled": true,
+      "applyAssetClass": true,
+      "applySwupdateRebootHour": true
+    }
+  }
+}
